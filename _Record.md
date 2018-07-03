@@ -1,5 +1,3 @@
-## _Record
-
 In `cherrypyscheduler`, `_Record` is a private class that simply acts as a namespace to hold two functions: `read()` and `write()`
 
 A custom record handler may be used by passing a similar class or instance as `record_handler` when starting `SchedulerPlugin`. This can be useful when storing the task record in a database.
