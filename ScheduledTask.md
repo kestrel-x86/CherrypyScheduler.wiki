@@ -34,7 +34,7 @@ The suggested way to call methods for a task is using `SchedulerPlugin.task_list
 
 `restart()` Resets the timer to the original arguments passed when creating the task. This ignores any changes made with `reload()`.
 
-`now()` Bypass timer and execute task function immediately. Calling `now()` will start the next `interval` immediately. A task that has been stopped will not be started, but the task will be called.
+`now()` Bypass timer and execute task function immediately. Calling `now()` will start the next `interval` immediately. A task that has been stopped will not be started, but the task will be called. If a task is already being executed a `TimerConflictError` exception will be raised.
 
 #### Properties
 All properties should be considered read-only, and modified only though `reload()` or a new instance of `ScheduledTask`. Modifying these properties may cause unpredictable behavior.
