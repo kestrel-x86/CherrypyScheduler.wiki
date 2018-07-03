@@ -4,9 +4,9 @@ A custom record handler may be used by passing a similar class or instance as `r
 
 `_Record` uses a simple `threading.Lock` to ensure the output file is not corrupted.
 
-#### Methods
+### Methods
 
-##### `read()`
+#### `read()`
 &emsp;Reads the task record from the `tasks_file`. If the task_file does not exist one will be created.
 
 Output:
@@ -14,7 +14,7 @@ Output:
 
 ---
 
-##### `write(name, le)`
+#### `write(name, le)`
 &emsp;Writes a task's last execution time to the `tasks_file`.
 
 Input:
