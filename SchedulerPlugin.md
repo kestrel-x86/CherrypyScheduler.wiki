@@ -34,6 +34,7 @@ Generally there is no need to interact directly with the SchedulerPlugin instanc
 Dict containing the names and last execution times of every task. This is representative of the data written to and read from `record_handler`
 
 It will be formatted as such:
+
     {'Log Task':
         {'last_execution': '2018-01-01 12:34:56'},
      'Backup Database':
