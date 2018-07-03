@@ -50,7 +50,7 @@ See the [ScheduledTask](https://github.com/sawyersteven/CherrypyScheduler/wiki/S
 
 ## Properties
 
-### `SchedulerPlugin.record`
+#### `SchedulerPlugin.record`
 
 Dict containing the names and last execution times of every task. This is representative of the data written to and read from `record_handler`
 
@@ -65,7 +65,7 @@ It will be formatted as such:
 
 ---
 
-### `SchedulerPlugin.task_list`
+#### `SchedulerPlugin.task_list`
 
 Dict containing the names and instances of every task. This allows you to directly access the instance of `ScheduledTask` in order to stop, reload, or otherwise manipulate their state.
 
@@ -77,7 +77,7 @@ It will be formatted as such:
    
 ---
  
-### `SchedulerPlugin.record_handler`
+#### `SchedulerPlugin.record_handler`
 
 Simply a reference to `record_handler` as passed when creating a `SchedulerPlugin` instance.
 
