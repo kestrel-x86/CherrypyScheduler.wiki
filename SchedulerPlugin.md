@@ -41,7 +41,7 @@ Generally there is no need to interact directly with the SchedulerPlugin instanc
 
 ---
 
-### `SchedulerPlugin.ScheduledTask(hour, minute, interval, task, auto_start=True, name=None)`
+#### `SchedulerPlugin.ScheduledTask(hour, minute, interval, task, auto_start=True, name=None)`
 
 A method to create a new instance of `SchedulerPlugin.__ScheduledTask` In order to have tasks listen to signals you must create tasks using the `SchedulerPlugin.ScheduledTask` method rather than directly instantiating a `SchedulerPlugin.__ScheduledTask` class.
 
