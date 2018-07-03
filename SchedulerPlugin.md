@@ -24,7 +24,13 @@ If you choose to use the built-in record handler you may specify a file path in 
 
 #### Methods
 
-Generally there is no need to interact directly with the SchedulerPlugin instance. Cherrypy emits signals to all plugins to start, stop, or restart as needed. Should you need to start, stop, or restart all tasks at once you may do so using methods of the same name: `start()`, `stop()`, `restart()`.
+Generally there is no need to interact directly with the SchedulerPlugin instance except to create new tasks. Cherrypy emits signals to all plugins to start, stop, or restart as needed. Should you need to start, stop, or restart all tasks at once you may do so using methods of the same name: `start()`, `stop()`, `restart()`.
+
+###### `SchedulerPlugin.ScheduledTask(hour, minute, interval, task, auto_start=True, name=None)`
+
+A method to create a new instance of `SchedulerPlugin.__ScheduledTask` In order to have tasks listen to signals you must create tasks using the `SchedulerPlugin.ScheduledTask` method rather than directly instantiating a `SchedulerPlugin.__ScheduledTask` class.
+
+See the `ScheduledTask` link in the sidebar for a full description of the arguments, properties, and methods.
 
 
 #### Properties
