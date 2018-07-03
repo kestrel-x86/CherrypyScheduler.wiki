@@ -29,22 +29,28 @@ Generally there is no need to interact directly with the SchedulerPlugin instanc
 #### `start()`
 &emsp;Starts all timers for tasks with `autostart=True`. Tasks with autostart disabled must be started individually.
 
+---
+
 #### `stop()`
 &emsp;Stops all timers for all tasks. Tasks currently being executed are allowed to finish.
+
+---
 
 #### `restart()`
 &emsp;Restarts all timers for all tasks using their initial parameters and ignoring all changes made with `ScheduledTask.reload()`
 
-###### `SchedulerPlugin.ScheduledTask(hour, minute, interval, task, auto_start=True, name=None)`
+---
+
+### `SchedulerPlugin.ScheduledTask(hour, minute, interval, task, auto_start=True, name=None)`
 
 A method to create a new instance of `SchedulerPlugin.__ScheduledTask` In order to have tasks listen to signals you must create tasks using the `SchedulerPlugin.ScheduledTask` method rather than directly instantiating a `SchedulerPlugin.__ScheduledTask` class.
 
-See the `ScheduledTask` link in the sidebar for a full description of the arguments, properties, and methods.
+See the [ScheduledTask](https://github.com/sawyersteven/CherrypyScheduler/wiki/ScheduledTask) link in the sidebar for a full description of the arguments, properties, and methods.
 
 
 ## Properties
 
-###### `SchedulerPlugin.record`
+### `SchedulerPlugin.record`
 
 Dict containing the names and last execution times of every task. This is representative of the data written to and read from `record_handler`
 
@@ -56,17 +62,22 @@ It will be formatted as such:
         {'last_execution': '2018-01-01 21:01:21'}
     }
 
-###### `SchedulerPlugin.task_list`
 
-Dict containing the names and instances of every task. This allows you to directly access the instance of `ScheduledTask` in order to stop, reload, or otherwise manipluate their state.
+---
+
+### `SchedulerPlugin.task_list`
+
+Dict containing the names and instances of every task. This allows you to directly access the instance of `ScheduledTask` in order to stop, reload, or otherwise manipulate their state.
 
 It will be formatted as such:
 
     {'Log Task': <SchedulerPlugin.__ScheduledTask object at 0x00000000>,
      'Backup Database': <SchedulerPlugin.__ScheduledTask object at 0x00000000>
     }
-    
-###### `SchedulerPlugin.record_handler`
+   
+---
+ 
+### `SchedulerPlugin.record_handler`
 
 Simply a reference to `record_handler` as passed when creating a `SchedulerPlugin` instance.
 
