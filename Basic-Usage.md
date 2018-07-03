@@ -48,4 +48,4 @@ Put it together and we have:
     cherrypy.quickstart(Root(), '/')
     
     
-This is all that is necesary to start a repeating task. For more options and documentation see the sidebar for SchedulerPlugin. ## TODO LINK ##
+This is all that is necesary to start a repeating task. For more options and documentation see the sidebar for [SchedulerPlugin](https://github.com/sawyersteven/CherrypyScheduler/wiki/SchedulerPlugin).
