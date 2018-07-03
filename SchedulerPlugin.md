@@ -22,7 +22,7 @@ For this reason you may pass the `record_handler` argument. This must be a class
 
 If you choose to use the built-in record handler you may specify a file path in which to keep the record. The built-in `_Record` class writes a JSON object to a text file in the same location as `cherrypyscheduler.py` but you may change this to any location you have read and write access to. This argument only affects the default record handler.
 
-## Methods
+### Methods
 
 Generally there is no need to interact directly with the SchedulerPlugin instance except to create new tasks. Cherrypy emits signals to all plugins to start, stop, or restart as needed. Should you need to start, stop, or restart all tasks at once you may do so using methods of the same name.
 
@@ -48,7 +48,7 @@ A method to create a new instance of `SchedulerPlugin.__ScheduledTask` In order 
 See the [ScheduledTask](https://github.com/sawyersteven/CherrypyScheduler/wiki/ScheduledTask) link in the sidebar for a full description of the arguments, properties, and methods.
 
 
-## Properties
+### Properties
 
 #### `SchedulerPlugin.record`
 
