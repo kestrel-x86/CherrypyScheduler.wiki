@@ -18,9 +18,9 @@ SchedulerPlugin requires an instance of the cherrypy engine to be passed as the 
 
 SchedulerPlugin keeps a record of each task and the last time it was executed. This is done so that tasks can be assigned a start time relative to the start of the cherrypy server without being skipped over if the server is rebooted before the the interval has elapsed. You may also wish to have access to this information elsewhere in your application.
 
-For this reason you may pass the `record_handler` argument. This must be a class instance or a class with staticmethods of both `read()` and `write()`. See the _Record link in the sidebar for more information. ## TODO LINK ##.
+For this reason you may pass the `record_handler` argument. This must be a class instance or a class with staticmethods of both `read()` and `write()`. See the `_Record` link in the sidebar for more information. ## TODO LINK ##.
 
-If you choose to use the built-in record handler you may specify a file path in which to keep the record. The built-in _Record class writes a JSON object to a text file in the same location as `cherrypyscheduler.py` but you may change this to any location you have read and write access to. This argument only affects the default record handler.
+If you choose to use the built-in record handler you may specify a file path in which to keep the record. The built-in `_Record` class writes a JSON object to a text file in the same location as `cherrypyscheduler.py` but you may change this to any location you have read and write access to. This argument only affects the default record handler.
 
 #### Methods
 
